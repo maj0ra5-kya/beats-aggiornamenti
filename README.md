@@ -1,116 +1,59 @@
 # Beats
 
-**Beats** è un'app per Windows con cui ascolti Apple Music in una finestra tutta sua, più curata e più comoda del sito nel browser.
-Ha temi, effetti che si muovono a ritmo di musica, un lettore grande a schermo intero con i testi, la coda dei brani, AirPlay, le statistiche di ascolto e molto altro.
+Beats è un'app per Windows che ho fatto per ascoltare Apple Music fuori dal browser. Dentro c'è Apple Music vero e proprio, con il tuo account e la tua libreria, ma in una finestra pensata per stare aperta tutto il giorno: temi, un lettore grande con i testi, la coda dei brani, AirPlay, le statistiche di ascolto e qualche effetto che si muove a tempo di musica.
 
-Questo repository contiene solo gli **aggiornamenti** di Beats: le copie installate li trovano e li scaricano da qui da sole.
+Non è un'app ufficiale e Apple non c'entra niente. Per ascoltare serve comunque un abbonamento ad Apple Music.
 
-> Beats è un progetto personale, non ufficiale, e non è collegato in alcun modo ad Apple.
-> Per ascoltare la musica serve un abbonamento Apple Music.
-
----
-
-## Cosa serve
-
-- Windows 10 o Windows 11 (64 bit)
-- Un abbonamento ad Apple Music e il tuo Apple Account
-- Una connessione a Internet
+Questo repository non contiene il codice da compilare, ma solo gli aggiornamenti: è da qui che le copie installate scaricano le versioni nuove.
 
 ## Installazione
 
-1. Ricevi il file **`Beats-Setup-<versione>.exe`** da chi ti ha passato Beats.
-2. Fai doppio clic sul file e segui le istruzioni.
-   Beats si installa solo per il tuo utente: non servono permessi da amministratore.
-3. Apri Beats e accedi con il tuo Apple Account, come sul sito di Apple Music.
+Ti serve un PC con Windows 10 o 11 a 64 bit, una connessione a Internet e un Apple Account con l'abbonamento attivo.
 
-Windows potrebbe mostrare l'avviso «Windows ha protetto il PC», perché l'installatore non ha una firma commerciale.
-In quel caso clicca **Ulteriori informazioni**, poi **Esegui comunque**.
+L'installatore, `Beats-Setup-<versione>.exe`, non lo trovi qui perché è troppo grande per questo repository: te lo passa direttamente chi ti ha consigliato Beats. Basta aprirlo e seguire i passaggi. Beats si installa solo per il tuo utente, quindi non chiede i permessi da amministratore. Alla prima apertura accedi con il tuo Apple Account, esattamente come faresti sul sito di Apple Music.
 
-### Disinstallare
+Può darsi che Windows mostri l'avviso «Windows ha protetto il PC», perché l'installatore non ha una firma commerciale. Se succede, clicca su «Ulteriori informazioni» e poi su «Esegui comunque».
 
-Vai in **Impostazioni di Windows → App → App installate**, cerca **Beats** e scegli **Disinstalla**.
+Per toglierlo si passa dalle impostazioni di Windows, in App › App installate, come per qualsiasi altro programma.
 
----
+## Cosa sa fare
 
-## Funzioni principali
+Il cuore di Beats è il lettore grande: copertina, testi sincronizzati e comandi, anche a schermo intero. Da lì apri la coda, dove puoi riordinare i brani trascinandoli, saltare a quello che vuoi o toglierne uno, e la cronologia di quello che hai ascoltato. Con AirPlay mandi la musica su HomePod e Apple TV di casa.
 
-### Ascolto
-- Tutto il catalogo e la tua libreria di Apple Music, con l'accesso del tuo account.
-- **Lettore grande** con copertina, testi sincronizzati e comandi, anche **a schermo intero**.
-- **Coda e cronologia** nel lettore grande: riordini i brani trascinandoli, salti a un brano, ne togli uno.
-- **AirPlay**: ascolti su HomePod e Apple TV della tua rete.
-- Scelta dell'**uscita audio**, **qualità di streaming** e **dissolvenza** su play e pausa.
-- **Pausa automatica** se scolleghi le cuffie.
-- **Volume all'avvio** e niente sospensione del PC mentre suona la musica.
-- **Timer di spegnimento** della musica.
+Brani, album e artisti della tua libreria hanno delle viste apposite, ordinate per data di aggiunta, così ritrovi subito le ultime cose che hai salvato. C'è anche una pagina di statistiche con i brani e gli artisti che ascolti di più e il tempo passato ad ascoltare.
 
-### Libreria
-- Viste di Beats per **Brani**, **Album** e **Artisti**, ordinate per data di aggiunta, accanto alla barra laterale.
-- **Ricerca rapida**.
-- **Statistiche di ascolto**: brani, artisti e tempo di ascolto.
+L'aspetto si può cambiare parecchio. Ci sono alcuni temi completi (Cyber, Gengy, Steampunk), la modalità chiara o scura e il colore d'accento. Si può regolare il vetro sfocato dei pannelli, mettere uno sfondo tuo e scegliere il carattere e gli angoli delle copertine. I temi si possono anche esportare e passare agli amici.
 
-### Aspetto
-- Temi completi (tra cui **Cyber**, **Gengy** e **Steampunk**), modalità chiara o scura e colore d'accento.
-- Vetro sfocato dietro i pannelli, riflessi, opacità di barra laterale, pannelli e player.
-- Sfondo personalizzato, con sfocatura, luminosità, saturazione, velatura, vignettatura e grana da pellicola.
-- Angoli di copertine e pannelli, intensità delle ombre, dimensione dell'interfaccia e carattere a scelta.
-- Si possono esportare e importare i temi.
+Nel lettore grande, dietro i comandi, può girare un effetto che segue la musica: onde, spettro, costellazione, matrice, linea, scintille, fuochi, aurora o un semplice bagliore. Si sceglie, o si spegne, nelle impostazioni del lettore grande.
 
-### Effetti a ritmo di musica
-Nel lettore grande, dietro i comandi, un effetto si muove con la musica che stai ascoltando:
-**Onde**, **Spettro**, **Costellazione**, **Matrice**, **Linea**, **Scintille**, **Fuochi**, **Aurora** e **Bagliore**.
-Si scelgono, o si spengono, in **Impostazioni → Lettore grande**.
-Dietro la colonna dei comandi l'effetto si attenua, così pulsanti e tempi restano leggibili.
+Poi ci sono le comodità di tutti i giorni:
+- scorciatoie da tastiera che funzionano anche con Beats in secondo piano;
+- l'icona nell'area di notifica;
+- l'avvio insieme a Windows;
+- la notifica quando cambia brano;
+- la pausa automatica se stacchi le cuffie;
+- un timer per fermare la musica dopo un po'.
 
-### Finestra e sistema
-- **Scorciatoie globali**: play/pausa, brano precedente e successivo, aggiungi ai preferiti, anche con Beats in secondo piano.
-- Icona nell'area di notifica. Con la **X** scegli se chiudere Beats o lasciarlo in background.
-- **Avvio con Windows** e finestra sempre in primo piano.
-- **Notifica al cambio brano** e brano in ascolto nel titolo della finestra.
-- Quando Beats non è in primo piano ferma le animazioni, per non pesare su giochi e altri programmi.
+Quando Beats non è la finestra in primo piano, le animazioni si fermano, così non rubano risorse ai giochi.
 
-### Collegamenti
-- **Last.fm**: invia i brani che ascolti al tuo profilo (scrobbling).
-- **Discord**: mostra sul tuo profilo cosa stai ascoltando.
-
----
+Se vuoi, Beats può anche mandare i brani che ascolti al tuo profilo Last.fm e mostrare su Discord cosa stai sentendo.
 
 ## Aggiornamenti
 
-Beats controlla gli aggiornamenti da solo all'avvio e ogni 6 ore.
-Quando ne esce uno compare un avviso: clicca **Installa ora** e Beats si aggiorna e si riapre in pochi secondi.
-Puoi anche controllare a mano in **Impostazioni → Aggiornamenti → Controlla adesso**.
+Non devi fare niente: Beats controlla da solo all'avvio e poi ogni sei ore. Quando c'è una versione nuova compare un avviso con il pulsante «Installa ora», e in pochi secondi Beats si aggiorna e si riapre. Se vuoi controllare subito, trovi il pulsante nelle impostazioni, alla voce Aggiornamenti.
 
-Ogni aggiornamento è un file zip di poche centinaia di KB.
-Prima di installarlo, Beats ne controlla l'impronta digitale (SHA-256) e lo scarta se non coincide con quella pubblicata.
+Ogni aggiornamento è un file zip di poche centinaia di KB. Prima di installarlo, Beats ne confronta l'impronta digitale (SHA-256) con quella pubblicata e lo scarta se non coincide.
 
-### Cosa c'è in questo repository
-
-| File | A cosa serve |
-| --- | --- |
-| `latest.json` | Numero dell'ultima versione, nome dello zip, impronta SHA-256, note e data |
-| `beats-<versione>.zip` | I file dell'app per quella versione |
-| `README.md` | Questa pagina |
-
-Qui resta solo l'ultima versione. Le precedenti sono nella cronologia del repository.
-
----
+In questo repository ci sono tre file. In `latest.json` ci sono il numero dell'ultima versione, il nome dello zip, la sua impronta, le note e la data. Accanto c'è lo zip dell'ultima versione (`beats-<versione>.zip`), e infine questa pagina. Le versioni precedenti restano nella cronologia del repository.
 
 ## Privacy
 
-- L'accesso ad Apple Music avviene sul sito di Apple: Beats non vede né salva la tua password.
-- Impostazioni, statistiche e cronologia d'ascolto restano sul tuo PC.
-- Beats non ha server suoi: si collega ad Apple Music, a GitHub per gli aggiornamenti e, se li attivi tu, a Last.fm e Discord.
+L'accesso ad Apple Music avviene sul sito di Apple, quindi Beats non vede e non salva la tua password. Impostazioni, statistiche e cronologia restano sul tuo PC. Beats non ha server suoi: parla con Apple Music, con GitHub per gli aggiornamenti e, solo se lo attivi tu, con Last.fm e Discord.
 
----
+## Se qualcosa non va
 
-## Problemi comuni
+Se la musica non parte, o compare un messaggio sui contenuti protetti, di solito basta chiudere e riaprire Beats. Se il problema resta, aggiorna Windows e reinstalla Beats con l'installatore più recente.
 
-**La musica non parte o dice che il contenuto è protetto.**
-Chiudi Beats e riaprilo. Se succede ancora, controlla che Windows sia aggiornato e reinstalla Beats con l'ultimo installatore.
+Se un aggiornamento sembra non arrivare, fai un controllo a mano dalle impostazioni.
 
-**Non vedo l'avviso dell'aggiornamento.**
-Apri **Impostazioni → Aggiornamenti → Controlla adesso**.
-
-**Beats occupa risorse mentre gioco.**
-Attiva **Ferma le animazioni quando Beats non è in primo piano** nelle impostazioni.
+Se mentre giochi Beats ti sembra pesante, attiva l'opzione che ferma le animazioni quando Beats non è in primo piano.
