@@ -1,16 +1,16 @@
 # Beats
 
-Beats è un'app per Windows che ho fatto per ascoltare Apple Music fuori dal browser. Dentro c'è Apple Music vero e proprio, con il tuo account e la tua libreria, ma in una finestra pensata per stare aperta tutto il giorno: temi, un lettore grande con i testi, la coda dei brani, AirPlay, le statistiche di ascolto e qualche effetto che si muove a tempo di musica.
+Beats è un'app per Windows che porta Apple Music fuori dal browser. Usa il tuo account e la tua libreria, come il sito di Apple, ma in una finestra più comoda da tenere aperta mentre lavori, studi o giochi. In più ha temi personalizzabili, un lettore a schermo intero con i testi sincronizzati, la coda dei brani, AirPlay, le statistiche di ascolto ed effetti che si muovono a ritmo di musica.
 
-Non è un'app ufficiale e Apple non c'entra niente. Per ascoltare serve comunque un abbonamento ad Apple Music.
+Beats è un progetto indipendente: non è un'app ufficiale e non è collegato ad Apple. Per ascoltare la musica serve un abbonamento ad Apple Music.
 
-Questo repository non contiene il codice da compilare, ma solo gli aggiornamenti: è da qui che le copie installate scaricano le versioni nuove.
+Qui trovi gli aggiornamenti di Beats: l'app li cerca e li installa da sola, senza che tu debba scaricare niente a mano.
 
 ## Installazione
 
 Ti serve un PC con Windows 10 o 11 a 64 bit, una connessione a Internet e un Apple Account con l'abbonamento attivo.
 
-L'installatore, `Beats-Setup-<versione>.exe`, non lo trovi qui perché è troppo grande per questo repository: te lo passa direttamente chi ti ha consigliato Beats. Basta aprirlo e seguire i passaggi. Beats si installa solo per il tuo utente, quindi non chiede i permessi da amministratore. Alla prima apertura accedi con il tuo Apple Account, esattamente come faresti sul sito di Apple Music.
+Beats si installa solo per il tuo utente, quindi non chiede i permessi da amministratore. Alla prima apertura accedi con il tuo Apple Account, esattamente come faresti sul sito di Apple Music.
 
 Può darsi che Windows mostri l'avviso «Windows ha protetto il PC», perché l'installatore non ha una firma commerciale. Se succede, clicca su «Ulteriori informazioni» e poi su «Esegui comunque».
 
