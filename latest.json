@@ -1,7 +1,7 @@
 {
-    "version":  "2.2.25",
-    "zip":  "beats-2.2.25.zip",
-    "sha256":  "606d1f06cbfd273563960ea8f4e93eb857243f2cbc499c6c061571858b28ff79",
-    "notes":  "Gli effetti seguono i colori della copertina in ascolto",
+    "version":  "2.2.26",
+    "zip":  "beats-2.2.26.zip",
+    "sha256":  "54d8077405d5124574e48cf656eb2d0a20541f5b16c6c0101265f6c8de96a694",
+    "notes":  "Lettore grande più fluido",
     "date":  "2026-12-06"
 }
